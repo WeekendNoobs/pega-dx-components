@@ -182,10 +182,9 @@ If this guide doesn't fix your problem:
 
 ## Quick Reference: Common Errors
 
-See [[../references/common-errors.md]] for a one-page error → fix lookup.
+- [Troubleshooting](https://docs.pega.com/constellation-ui-kit/troubleshooting-dx-components) — Error fixes
 
 ## Related
 
-- [[creating-components.md]] — How to create
-- [[../references/pcore-quick-ref.md]] — API reference
-- https://docs.pega.com/constellation-ui-kit/pconnect-apis
+- [Creating Components](https://docs.pega.com/constellation-ui-kit/creating-custom-dx-components) — How to create
+- [PConnect API](https://docs.pega.com/constellation-ui-kit/pconnect-apis) — API reference

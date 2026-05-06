@@ -224,8 +224,8 @@ if (typeof unsub === 'function') {
 
 ## Related
 
-- [[common-errors.md]] — Error fixes
-- https://docs.pega.com/constellation-ui-kit/pconnect-apis — Official API docs
+- [PConnect API Docs](https://docs.pega.com/constellation-ui-kit/pconnect-apis)
+- [Troubleshooting](https://docs.pega.com/constellation-ui-kit/troubleshooting-dx-components)
 
 | Mistake | Fix |
 |---------|-----|

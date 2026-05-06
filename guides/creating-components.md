@@ -208,7 +208,7 @@ Example: `Acme_Forms_RichTextEditor`
 | Check if editable | `pConnect.isEditable()` |
 | Refresh section | `pConnect.getActions().refreshSection('sectionName')` |
 
-See [[../references/pcore-quick-ref.md]] for full reference.
+See [PCore API Reference](https://docs.pega.com/constellation-ui-kit/pconnect-apis) for full reference.
 
 ## Common Problems
 
@@ -221,7 +221,6 @@ See [[../references/pcore-quick-ref.md]] for full reference.
 
 ## Related
 
-- [[debugging-components.md]] — Fix problems
-- [[../references/pcore-quick-ref.md]] — API reference
-- [[../references/common-errors.md]] — Error lookup
-- https://docs.pega.com/constellation-ui-kit/troubleshooting-dx-components
+- [Troubleshooting Guide](https://docs.pega.com/constellation-ui-kit/troubleshooting-dx-components) — Fix problems
+- [PConnect API Docs](https://docs.pega.com/constellation-ui-kit/pconnect-apis) — API reference
+- [Common Errors](https://docs.pega.com/constellation-ui-kit/troubleshooting-dx-components) — Error lookup

@@ -31,10 +31,10 @@ A skill for building custom DX components in Pega Constellation UI. Covers creat
 
 | Scenario | Start Here |
 |----------|------------|
-| First time building a component | [[guides/creating-components.md]] |
-| Component won't load | [[guides/debugging-components.md]] |
+| First time building a component | [Creating Custom DX Components](https://docs.pega.com/constellation-ui-kit/creating-custom-dx-components) |
+| Component won't load | [Troubleshooting](https://docs.pega.com/constellation-ui-kit/troubleshooting-dx-components) |
 | Need API reference | https://docs.pega.com/constellation-ui-kit/pconnect-apis |
-| Error lookup | [[references/common-errors.md]] |
+| Error lookup | [Troubleshooting](https://docs.pega.com/constellation-ui-kit/troubleshooting-dx-components) |
 
 ## Quick Start
 
@@ -116,4 +116,4 @@ Full API: https://docs.pega.com/constellation-ui-kit/pconnect-apis
 | Storybook blank | Run `npm install` first |
 | Name too long | Shorten org/library names |
 
-See [[references/common-errors.md]] for full error list.
+See [Troubleshooting Guide](https://docs.pega.com/constellation-ui-kit/troubleshooting-dx-components) for full error list.
