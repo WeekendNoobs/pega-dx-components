@@ -1,6 +1,6 @@
 # Creating Custom DX Components
 
-Step-by-step guide to building custom DX components for Pega Constellation UI. For full documentation, see the [official Pega guide](https://docs.pega.com/constellation-ui-kit/creating-custom-dx-components).
+Step-by-step guide to building custom DX components for Pega Constellation UI. For full documentation, see the [official Pega guide](https://docs.pega.com/bundle/platform/page/platform/user-experience/creating-custom-dx-components-con.html).
 
 ## What You Need First
 
@@ -208,7 +208,7 @@ Example: `Acme_Forms_RichTextEditor`
 | Check if editable | `pConnect.isEditable()` |
 | Refresh section | `pConnect.getActions().refreshSection('sectionName')` |
 
-See [PCore API Reference](https://docs.pega.com/constellation-ui-kit/pconnect-apis) for full reference.
+See [PCore API Reference](https://docs.pega.com/bundle/platform/page/platform/constellation-ui-kit/pconnect-apis.html) for full reference.
 
 ## Common Problems
 
@@ -221,6 +221,6 @@ See [PCore API Reference](https://docs.pega.com/constellation-ui-kit/pconnect-ap
 
 ## Related
 
-- [Troubleshooting Guide](https://docs.pega.com/constellation-ui-kit/troubleshooting-dx-components) — Fix problems
-- [PConnect API Docs](https://docs.pega.com/constellation-ui-kit/pconnect-apis) — API reference
-- [Common Errors](https://docs.pega.com/constellation-ui-kit/troubleshooting-dx-components) — Error lookup
+- [Pega Academy Troubleshooting](https://academy.pega.com/mission/constellation-dx-components/v1) — Fix problems
+- [PConnect API Docs](https://docs.pega.com/bundle/platform/page/platform/constellation-ui-kit/pconnect-apis.html) — API reference
+- [Pega Academy](https://academy.pega.com/mission/constellation-dx-components/v1) — Error lookup

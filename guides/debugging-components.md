@@ -1,6 +1,6 @@
 # Debugging Custom DX Components
 
-Quick fixes for problems when building custom DX components. Official troubleshooting guide: https://docs.pega.com/constellation-ui-kit/troubleshooting-dx-components
+Quick fixes for problems when building custom DX components. See [Pega Academy Troubleshooting](https://academy.pega.com/mission/constellation-dx-components/v1) for the official guide.
 
 ## First: Find Where the Problem Is
 
@@ -182,9 +182,9 @@ If this guide doesn't fix your problem:
 
 ## Quick Reference: Common Errors
 
-- [Troubleshooting](https://docs.pega.com/constellation-ui-kit/troubleshooting-dx-components) — Error fixes
+- [Pega Academy Troubleshooting](https://academy.pega.com/mission/constellation-dx-components/v1) — Error fixes
 
 ## Related
 
-- [Creating Components](https://docs.pega.com/constellation-ui-kit/creating-custom-dx-components) — How to create
-- [PConnect API](https://docs.pega.com/constellation-ui-kit/pconnect-apis) — API reference
+- [Creating Components](https://docs.pega.com/bundle/platform/page/platform/user-experience/creating-custom-dx-components-con.html) — How to create
+- [PConnect API](https://docs.pega.com/bundle/platform/page/platform/constellation-ui-kit/pconnect-apis.html) — API reference
