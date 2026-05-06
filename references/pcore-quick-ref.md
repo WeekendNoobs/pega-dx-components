@@ -1,6 +1,6 @@
 # PCore and PConnect Quick Reference
 
-Essential APIs for Pega Constellation custom DX components. Official reference: https://docs.pega.com/bundle/platform/page/platform/constellation-ui-kit/pconnect-apis.html
+Essential APIs for Pega Constellation custom DX components. Official reference: https://docs.pega.com/bundle/pcore-pconnect/page/pcore-pconnect-public-apis/api/using-pcore-pconnect-public-apis.html
 
 ## PCore
 
@@ -224,8 +224,9 @@ if (typeof unsub === 'function') {
 
 ## Related
 
-- [PConnect API Docs](https://docs.pega.com/bundle/platform/page/platform/constellation-ui-kit/pconnect-apis.html)
-- [Pega Academy Troubleshooting](https://academy.pega.com/mission/constellation-dx-components/v1)
+- [PConnect API Docs](https://docs.pega.com/bundle/pcore-pconnect/page/pcore-pconnect-public-apis/api/using-pcore-pconnect-public-apis.html)
+- [Troubleshooting Guide](https://docs.pega.com/bundle/constellation-dx-components/page/constellation-dx-components/custom-components/troubleshooting-component-builder.html)
+- [UI Gallery](https://pegasystems.github.io/constellation-ui-gallery/)
 
 | Mistake | Fix |
 |---------|-----|

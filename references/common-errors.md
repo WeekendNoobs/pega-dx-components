@@ -93,4 +93,4 @@ npm install
 1. Copy the exact error message
 2. Check Pega logs (Dev Studio → Logs)
 3. Check browser console (F12 → Console)
-4. See [Pega Academy Troubleshooting](https://academy.pega.com/mission/constellation-dx-components/v1) for help.
+4. See [Troubleshooting Guide](https://docs.pega.com/bundle/constellation-dx-components/page/constellation-dx-components/custom-components/troubleshooting-component-builder.html) for help.

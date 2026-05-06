@@ -11,12 +11,13 @@ A skill for building custom DX components in Pega Constellation UI. Covers creat
 
 | Topic | Link |
 |-------|------|
-| DX Components Overview | https://docs.pega.com/bundle/platform/page/platform/user-experience/constellation-dx-components.html |
+| DX Components Overview | https://academy.pega.com/topic/constellation-dx-components/v2 |
 | Create Components | https://docs.pega.com/bundle/platform/page/platform/user-experience/creating-custom-dx-components-con.html |
-| Pega Academy | https://academy.pega.com/mission/constellation-dx-components/v1 |
-| PConnect API | https://docs.pega.com/bundle/platform/page/platform/constellation-ui-kit/pconnect-apis.html |
-| PCore APIs | https://docs.pega.com/bundle/platform/page/platform/constellation-ui-kit/sdk-apis.html |
+| SDK Setup | https://academy.pega.com/challenge/setting-your-development-environment/v1 |
+| PConnect API | https://docs.pega.com/bundle/pcore-pconnect/page/pcore-pconnect-public-apis/api/using-pcore-pconnect-public-apis.html |
+| Troubleshooting | https://docs.pega.com/bundle/constellation-dx-components/page/constellation-dx-components/custom-components/troubleshooting-component-builder.html |
 | UI Gallery | https://github.com/pegasystems/constellation-ui-gallery |
+| Storybook Docs | https://pegasystems.github.io/constellation-ui-gallery/ |
 
 ## What This Skill Covers
 
@@ -30,9 +31,9 @@ A skill for building custom DX components in Pega Constellation UI. Covers creat
 | Scenario | Start Here |
 |----------|------------|
 | First time building a component | [Creating Custom DX Components](https://docs.pega.com/bundle/platform/page/platform/user-experience/creating-custom-dx-components-con.html) |
-| Component won't load | [Troubleshooting](https://academy.pega.com/mission/constellation-dx-components/v1) |
-| Need API reference | https://docs.pega.com/bundle/platform/page/platform/constellation-ui-kit/pconnect-apis.html |
-| Error lookup | [Troubleshooting](https://academy.pega.com/mission/constellation-dx-components/v1) |
+| Component won't load | [Troubleshooting](https://docs.pega.com/bundle/constellation-dx-components/page/constellation-dx-components/custom-components/troubleshooting-component-builder.html) |
+| Need API reference | [PConnect API](https://docs.pega.com/bundle/pcore-pconnect/page/pcore-pconnect-public-apis/api/using-pcore-pconnect-public-apis.html) |
+| Error lookup | [Troubleshooting](https://docs.pega.com/bundle/constellation-dx-components/page/constellation-dx-components/custom-components/troubleshooting-component-builder.html) |
 
 ## Quick Start
 
@@ -56,7 +57,7 @@ npm run startStorybook
 ```bash
 npm run upload
 ```
-See [Pega Academy](https://academy.pega.com/mission/constellation-dx-components/v1) for publishing guide.
+See [Creating Custom DX Components](https://docs.pega.com/bundle/platform/page/platform/user-experience/creating-custom-dx-components-con.html) for publishing guide.
 
 ## File Structure
 
@@ -82,13 +83,13 @@ pega-dx-components/
 - Pega environment access (for publishing)
 - OAuth client set up in Pega
 
-See [Pega Academy](https://academy.pega.com/mission/constellation-dx-components/v1) for setup guide.
+See [Pega Academy SDK Setup](https://academy.pega.com/challenge/setting-your-development-environment/v1) for setup guide.
 
 ## External Resources
 
 | Resource | Link |
 |----------|------|
-| Pega UI Kit docs | https://docs.pega.com/bundle/platform/page/platform/user-experience/constellation-dx-components.html |
+| DX Components Overview | https://academy.pega.com/topic/constellation-dx-components/v2 |
 | Constellation UI Gallery | https://github.com/pegasystems/constellation-ui-gallery |
 | Pega Community | https://community.pega.com |
 
@@ -102,7 +103,7 @@ See [Pega Academy](https://academy.pega.com/mission/constellation-dx-components/
 | Refresh section | `pConnect.getActions().refreshSection('name')` |
 | Get field metadata | `pConnect.getMetadata()` |
 
-Full API: https://docs.pega.com/bundle/platform/page/platform/constellation-ui-kit/pconnect-apis.html
+Full API: https://docs.pega.com/bundle/pcore-pconnect/page/pcore-pconnect-public-apis/api/using-pcore-pconnect-public-apis.html
 
 ## Troubleshooting
 
@@ -113,4 +114,4 @@ Full API: https://docs.pega.com/bundle/platform/page/platform/constellation-ui-k
 | Storybook blank | Run `npm install` first |
 | Name too long | Shorten org/library names |
 
-See [Pega Academy Troubleshooting](https://academy.pega.com/mission/constellation-dx-components/v1) for full error list.
+See [Troubleshooting Guide](https://docs.pega.com/bundle/constellation-dx-components/page/constellation-dx-components/custom-components/troubleshooting-component-builder.html) for full error list.
